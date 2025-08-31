@@ -1,6 +1,6 @@
 === WP Admin Sticky Notes ===
 
-Contributors: sunny
+Contributors: Sunny Dadi
 Tags: admin, notes, dashboard, sticky, user-notes
 Requires at least: 5.0
 Tested up to: 6.5
